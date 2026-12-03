@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 64" width="1280" height="64" role="img" aria-label="End of profile">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0"/><stop offset="0.5" stop-color="#3fb950" stop-opacity="0.7"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1279" height="63" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="240" y="0" width="800" height="1.5" fill="url(#l)"/>
+<text x="640" y="38" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="15" fill="#8b949e"><tspan fill="#3fb950">mekawy@offsec</tspan>:~$ exit  <tspan fill="#6e7681"># thanks for stopping by</tspan></text>
+</svg>
